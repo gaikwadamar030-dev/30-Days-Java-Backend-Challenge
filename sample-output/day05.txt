@@ -1,0 +1,36 @@
+========================
+ EMPLOYEE DATA ANALYSIS 
+========================
+
+--- All Employees ---
+101 | Amar | IT | 45000.0
+102 | Rahul | HR | 30000.0
+103 | Priya | IT | 60000.0
+104 | Sneha | Finance | 40000.0
+105 | Rohit | IT | 55000.0
+106 | Pooja | HR | 35000.0
+
+--- Salary Above 40000 ---
+101 | Amar | IT | 45000.0
+103 | Priya | IT | 60000.0
+105 | Rohit | IT | 55000.0
+
+--- Salary High to Low ---
+103 | Priya | IT | 60000.0
+105 | Rohit | IT | 55000.0
+101 | Amar | IT | 45000.0
+104 | Sneha | Finance | 40000.0
+106 | Pooja | HR | 35000.0
+102 | Rahul | HR | 30000.0
+
+--- Highest Salary ---
+103 | Priya | IT | 60000.0
+
+Total Salary: 265000.0
+Average Salary: 44166.67
+Employees Above 40000: 3
+
+--- Department Wise Employees ---
+Finance : [Sneha]
+HR : [Rahul, Pooja]
+IT : [Amar, Priya, Rohit]

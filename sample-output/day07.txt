@@ -1,0 +1,16 @@
+========================
+ TICKET BOOKING SYSTEM 
+========================
+Amar requested 4 tickets.
+Amar: Booking Successful!
+Remaining Tickets: 6
+------------------------
+Priya requested 5 tickets.
+Priya: Booking Successful!
+Remaining Tickets: 1
+------------------------
+Rahul requested 3 tickets.
+Rahul: Booking Failed!
+------------------------
+Final Available Tickets: 1
+Booking Process Completed.

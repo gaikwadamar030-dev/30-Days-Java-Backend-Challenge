@@ -1,0 +1,32 @@
+=== PRODUCT FILTERING SYSTEM (Lambda Expressions) ===
+
+--- All Products ---
+ID    Name         Category        Price
+101   Laptop       Electronics     INR 55000.00
+102   Mouse        Electronics     INR 800.00
+103   Keyboard     Electronics     INR 1500.00
+104   Mobile       Electronics     INR 28000.00
+105   Shoes        Fashion         INR 2500.00
+106   T-Shirt      Fashion         INR 900.00
+
+--- Products with Price > 2000 ---
+ID    Name         Category        Price
+101   Laptop       Electronics     INR 55000.00
+104   Mobile       Electronics     INR 28000.00
+105   Shoes        Fashion         INR 2500.00
+
+--- Products in Category: Electronics ---
+ID    Name         Category        Price
+101   Laptop       Electronics     INR 55000.00
+102   Mouse        Electronics     INR 800.00
+103   Keyboard     Electronics     INR 1500.00
+104   Mobile       Electronics     INR 28000.00
+
+--- Products Sorted by Price (Low to High) ---
+ID    Name         Category        Price
+102   Mouse        Electronics     INR 800.00
+106   T-Shirt      Fashion         INR 900.00
+103   Keyboard     Electronics     INR 1500.00
+105   Shoes        Fashion         INR 2500.00
+104   Mobile       Electronics     INR 28000.00
+101   Laptop       Electronics     INR 55000.00
