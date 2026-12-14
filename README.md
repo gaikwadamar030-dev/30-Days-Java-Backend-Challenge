@@ -8,6 +8,9 @@ One Java 17 learning project with separate packages and one launcher.
 | 02 | Payment System | Interface, polymorphism |
 | 03 | Student Management | HashMap, ArrayList, CRUD, sorting |
 | 04 | Banking Application | Custom exceptions, BigDecimal |
+| 05 | Employee Data Analysis | Streams, filtering, sorting, grouping |
+| 06 | Product Filtering | Lambda expressions, Predicate, sorting |
+| 07 | Ticket Booking | Threads, synchronization, join |
 
 ## Eclipse
 1. Extract ZIP.
@@ -24,8 +27,10 @@ javac --release 17 -d out $files
 java -cp out com.amar.challenge.Main
 ```
 
-## Continue Day 05
-Create package `com.amar.challenge.day05` and class `EmployeeAnalysisApp` with a `public static void run()` method. Add menu option 5 and switch case in Main.java. Continue this pattern through Day 07. Add SQL scripts in `database/day08/` etc. Later add Hibernate / Spring Boot Maven modules within this same repository rather than forcing everything into one console application.
+## Continue Day 08
+Add SQL scripts in `database/day08/`. Later add Hibernate / Spring Boot Maven modules in this repository.
+
+Day 07 is a simulation using one shared booking object; the thread execution order and final available tickets can vary. It is not a distributed production booking system.
 
 ## Notes
 The payment and banking examples are educational simulations, no real money or payment APIs. Student and bank data remain in memory during a run and are lost on exit. Day 01 and 02 use double for simple teaching examples, not production monetary calculations. No external dependencies. Source is compiled with `--release 17`; tests are in `tests/SmokeTest.java`.
@@ -38,3 +43,6 @@ java -cp out SmokeTest
 
 ## GitHub
 Use one repository. Commit each completed package. Do not upload bin/out directories or credentials. Add your own actual screenshots when you run the code.
+
+## Upload to existing GitHub repository
+Extract the ZIP and open the inner project folder. Drag the `src` folder itself (not just its contents) into the repository root via Add file > Upload files. Also upload the updated README.md and tests folder; retain the Eclipse configuration files. Do not upload the ZIP itself as a substitute for source files.
