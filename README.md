@@ -11,6 +11,18 @@ One Java 17 learning project with separate packages and one launcher.
 | 05 | Employee Data Analysis | Streams, filtering, sorting, grouping |
 | 06 | Product Filtering | Lambda expressions, Predicate, sorting |
 | 07 | Ticket Booking | Threads, synchronization, join |
+| 08 | Employee Database | MySQL CRUD, aggregate queries |
+| 09 | E-Commerce Orders | SQL joins, relationships |
+| 10 | Salary Analytics | CTEs, subqueries, window functions |
+| 11 | Employee CRUD | JDBC, PreparedStatement |
+| 12 | Bank Transfer | JDBC transactions, commit, rollback |
+| 13 | Employee Mapping | Hibernate entity, Session |
+| 14 | Product CRUD | Hibernate persistence |
+| 15 | Student REST API | Spring Boot, Spring Data JPA |
+| 16 | Exception Handling & DI | try/catch/finally, constructor injection |
+| 17 | Employee REST API | Pagination, sorting, filtering |
+| 18 | Global Exception Handling | REST advice, HTTP status codes |
+| 19 | Input Validation | Jakarta Bean Validation, field errors |
 
 ## Eclipse
 1. Extract ZIP.
@@ -27,13 +39,13 @@ javac --release 17 -d out $files
 java -cp out com.amar.challenge.Main
 ```
 
-## Continue Day 08
-Add SQL scripts in `database/day08/`. Later add Hibernate / Spring Boot Maven modules in this repository.
+## Days 08–19
+See [DAY08-19.md](DAY08-19.md) for module setup, run commands, and sample API requests. SQL scripts are in `database/`; standalone Maven projects are in `jdbc/`, `hibernate/`, and `spring-boot/`. The original launcher still runs Days 01–07; Day 16 also has a standalone Core Java example.
 
 Day 07 is a simulation using one shared booking object; the thread execution order and final available tickets can vary. It is not a distributed production booking system.
 
 ## Notes
-The payment and banking examples are educational simulations, no real money or payment APIs. Student and bank data remain in memory during a run and are lost on exit. Day 01 and 02 use double for simple teaching examples, not production monetary calculations. No external dependencies. Source is compiled with `--release 17`; tests are in `tests/SmokeTest.java`.
+The payment and banking examples are educational simulations, no real money or payment APIs. Student and bank data remain in memory during a run and are lost on exit. Day 01 and 02 use double for simple teaching examples, not production monetary calculations. Days 01–07 have no external dependencies. Source is compiled with `--release 17`; tests are in `tests/SmokeTest.java`.
 
 ## Test (PowerShell, after compilation)
 ```powershell
