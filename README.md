@@ -23,6 +23,7 @@ One Java 17 learning project with separate packages and one launcher.
 | 17 | Employee REST API | Pagination, sorting, filtering |
 | 18 | Global Exception Handling | REST advice, HTTP status codes |
 | 19 | Input Validation | Jakarta Bean Validation, field errors |
+| 20 | [Employee Management REST API](spring-boot/day20-employee-api/README.md) | Controller, Service, Repository, CRUD, validation |
 
 ## Eclipse
 1. Extract ZIP.
