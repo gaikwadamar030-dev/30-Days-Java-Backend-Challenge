@@ -27,6 +27,7 @@ One Java 17 learning project with separate packages and one launcher.
 | 21 | [Employee API Pagination](spring-boot/day21-23-backend-api/README.md#day-21--pagination-sorting-and-search) | Spring Data JPA, pagination, sorting, name search |
 | 22 | [Transaction Management](spring-boot/day21-23-backend-api/README.md#day-22--transaction-management) | @Transactional, commit, rollback |
 | 23 | [Global Exception Handling](spring-boot/day21-23-backend-api/README.md#day-23--global-exception-handling) | @RestControllerAdvice, HTTP 404, JSON errors |
+| 25 | [Employee SQL JOINs](database/day25/employee_joins.sql) | INNER JOIN, LEFT JOIN, finding unassigned employees |
 
 ## Eclipse
 1. Extract ZIP.
