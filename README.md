@@ -29,6 +29,7 @@ One Java 17 learning project with separate packages and one launcher.
 | 23 | [Global Exception Handling](spring-boot/day21-23-backend-api/README.md#day-23--global-exception-handling) | @RestControllerAdvice, HTTP 404, JSON errors |
 | 24 | [Role-Based Secure REST API](spring-boot/day24-security-api/README.md) | Spring Security, HTTP Basic, BCrypt, role-based authorization |
 | 25 | [Employee SQL JOINs](database/day25/employee_joins.sql) | INNER JOIN, LEFT JOIN, finding unassigned employees |
+| 26 | [SQL Duplicate Detection](database/day26/duplicate_detection.sql) | DISTINCT, GROUP BY, HAVING, COUNT, read-only deduplication |
 
 ## Eclipse
 1. Extract ZIP.
